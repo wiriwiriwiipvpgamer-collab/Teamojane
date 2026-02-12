@@ -1,0 +1,102 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Te amo💕</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+}
+</style>
+</head>
+
+<body class="flex items-center justify-center h-screen text-center">
+
+<div class="bg-white p-8 rounded-2xl shadow-2xl max-w-md animate-fade-in">
+  <h1 class="text-3xl font-bold text-pink-600 mb-4">
+    💕
+  </h1>
+
+  <p class="text-gray-700 mb-6">
+     Te amo con cada pedacito de mi corazon💕
+  </p>
+
+  <div class="flex justify-center gap-4">
+    <button onclick="aceptar()" 
+      class="bg-pink-500 hover:bg-pink-600 text-white px-6 py-2 rounded-xl transition">
+      Continuar💕
+    </button>
+
+    <button onclick="mover(this)" 
+      class="bg-gray-400 text-white px-6 py-2 rounded-xl">
+      No 😅
+    </button>
+  </div>
+
+  <p id="mensajeFinal" class="mt-6 text-xl font-semibold text-pink-600 hidden">
+   Te amo con toda mi alma mi princesita hermosa, estoy muy orgulloso de todo el esfuerzo que estas haciendo mi amor, sos la mujer mas increible y maravillosa que hay en el mundo, gracias por darme el privilegio de ser tu novio y poder vivir todo este proceso a tu lado. Te amo con toda mi alma mi amor y confio muchisimo en vos se que sos muy capaz mi princesita hermosa a si que seguile metiendo que te va a ir excelente mi amor, te amo con toda mi alma mi amoor💕
+   
+  </p>
+</div>
+
+<script>
+function aceptar() {
+  document.getElementById("mensajeFinal").classList.remove("hidden");
+}
+
+function mover(boton) {
+  boton.style.position = "absolute";
+  boton.style.top = Math.random() * 80 + "%";
+  boton.style.left = Math.random() * 80 + "%";
+}
+</script><script>
+function aceptar() {
+  document.getElementById("mensajeFinal").classList.remove("hidden");
+  lluviaDeCorazones();
+}
+
+function mover(boton) {
+  boton.style.position = "absolute";
+  boton.style.top = Math.random() * 80 + "%";
+  boton.style.left = Math.random() * 80 + "%";
+}
+
+function lluviaDeCorazones() {
+  setInterval(() => {
+    const corazon = document.createElement("div");
+    corazon.innerHTML = "💖";
+    corazon.style.position = "fixed";
+    corazon.style.top = "-30px"; // empiezan arriba
+    corazon.style.left = Math.random() * 100 + "vw";
+    corazon.style.fontSize = (Math.random() * 20 + 20) + "px";
+    corazon.style.pointerEvents = "none";
+    corazon.style.zIndex = "9999";
+
+    // animación directa desde JS
+    corazon.animate(
+      [
+        { transform: "translateY(0)", opacity: 1 },
+        { transform: "translateY(110vh)", opacity: 0 }
+      ],
+      {
+        duration: Math.random() * 2000 + 3000,
+        easing: "linear"
+      }
+    );
+
+    document.body.appendChild(corazon);
+
+    setTimeout(() => {
+      corazon.remove();
+    }, 5000);
+  }, 250); // velocidad de lluvia (más bajo = más intensa)
+}
+</script>
+
+
+</body>
+
+</html
